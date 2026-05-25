@@ -1,0 +1,17 @@
+theme = Dracula
+background-opacity = 0.9
+
+font-family = "VictorMono Nerd Font Mono"
+font-size = 13
+font-feature = +calt, +liga, +dlig
+font-thicken = true
+
+window-colorspace = display-p3
+macos-titlebar-style = hidden
+macos-titlebar-proxy-icon = hidden
+macos-option-as-alt = true
+
+confirm-close-surface = false
+quit-after-last-window-closed = true
+
+initial-command = /bin/zsh -l -c "tmux a || tmux"
