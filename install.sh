@@ -39,7 +39,7 @@ fi
 # ─── 3. Brew Bundle ──────────────────────────────────────────
 section "Installing packages from Brewfile"
 info "Running: brew bundle --file=$DOTFILES_DIR/Brewfile"
-brew bundle --file="$DOTFILES_DIR/Brewfile" --no-lock
+brew bundle --file="$DOTFILES_DIR/Brewfile"
 
 # ─── 4. Shell: link zshrc ────────────────────────────────────
 section "Zsh configuration"
